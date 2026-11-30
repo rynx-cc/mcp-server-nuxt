@@ -258,6 +258,8 @@ Not officially yet. It's tested on macOS and Linux.
 
 Pull requests are welcome.
 
+> **Note:** Development (tests and CI) requires Node.js 20+ because Vitest 4 dropped Node 18. The published package itself still runs on Node.js 18 — the `engines` field keeps `>=18.0.0`.
+
 ```bash
 git clone https://github.com/rynx-cc/mcp-server-nuxt.git
 cd mcp-server-nuxt
