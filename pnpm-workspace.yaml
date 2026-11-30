@@ -1,0 +1,12 @@
+# pnpm 12 project settings (replaces the old package.json "pnpm" field).
+# Allow esbuild postinstall so tsup/vitest can run.
+allowBuilds:
+  esbuild: true
+
+# tsup declares esbuild ^0.27.0, which resolves to the vulnerable 0.27.7.
+# Pin it to the safe 0.27.2 (outside <=0.24.2 and 0.27.3-0.28.0).
+# eslint-flat-config-utils 3.1.0+ uses Object.groupBy (Node 22+); 3.0.2 is the
+# last version that still runs on Node 20.
+overrides:
+  tsup>esbuild: 0.27.2
+  eslint-flat-config-utils: 3.0.2
