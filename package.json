@@ -1,7 +1,7 @@
 {
   "name": "mcp-server-nuxt",
   "type": "module",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "packageManager": "pnpm@12.8.1",
   "description": "MCP server for Nuxt projects — exposes routes, components, config, and more to AI agents",
   "author": "rynx-cc",

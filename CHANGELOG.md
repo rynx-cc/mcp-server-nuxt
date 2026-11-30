@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.2 - 2026-11-30
+
+No runtime changes: the published server code and every tool behave exactly as in 0.9.1. This release only ships toolchain work.
+
+### Changed
+- Dev toolchain moved out of advisory ranges ([#24](https://github.com/rynx-cc/mcp-server-nuxt/pull/24)), fixing the advisory tracked in [#14](https://github.com/rynx-cc/mcp-server-nuxt/issues/14).
+- Project migrated from npm to pnpm and gained ESLint ([#23](https://github.com/rynx-cc/mcp-server-nuxt/pull/23)).
+
 ## 0.9.1 - 2026-11-19
 
 ### Fixed
